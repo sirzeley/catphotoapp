@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CatPhotoApp</title>
+  </head>
+  <body>
+    <main>
+      <h1>CatPhotoApp</h1>
+      <section>
+        <h2>Cat Photos</h2>
+        <p>Everyone loves <a href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg">cute cats</a> online!</p>
+        <p>See more <a target="_blank" href="https://freecatphotoapp.com">cat photos</a> in our gallery.</p>
+        <a href="https://freecatphotoapp.com"><img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" alt="A cute orange cat lying on its back."></a>
+      </section>
+      <section>
+        <h2>Cat Lists</h2>
+        <h3>Things cats love:</h3>
+        <ul>
+          <li>catnip</li>
+          <li>laser pointers</li>
+          <li>lasagna</li>
+        </ul>
+        <figure>
+          <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg" alt="A slice of lasagna on a plate.">
+          <figcaption>Cats <em>love</em> lasagna.</figcaption>  
+        </figure>
+        <h3>Top 3 things cats hate:</h3>
+        <ol>
+          <li>flea treatment</li>
+          <li>thunder</li>
+          <li>other cats</li>
+        </ol>
+        <figure>
+          <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Five cats looking around a field.">
+          <figcaption>Cats <strong>hate</strong> other cats.</figcaption>  
+        </figure>
+      </section>
+      <section>
+        <h3>Cat Form</h3>
+        <form action="https://freecatphotoapp.com/submit-cat-photo">
+          <fieldset>
+            <legend>Is your cat an indoor or outdoor cat?</legend>
+            <label><input id="indoor" type="radio" name="indoor-outdoor" value="indoor" checked> Indoor</label>
+            <label><input id="outdoor" type="radio" name="indoor-outdoor" value="outdoor"> Outdoor</label>
+          </fieldset>
+          <fieldset>
+            <legend>What's your cat's personality?</legend>
+            <input id="loving" type="checkbox" name="personality" value="loving" checked> <label for="loving">Loving</label>
+            <input id="lazy" type="checkbox" name="personality" value="lazy"> <label for="lazy">Lazy</label>
+            <input id="energetic" type="checkbox" name="personality" value="energetic"> <label for="energetic">Energetic</label>
+          </fieldset>
+          <input type="text" name="catphotourl" placeholder="cat photo URL" required>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+      <section>
+        <h4>adopt a cat</h4>
+        <p>Find your new best cat friend!
+          <figure>
+          <img src="https://th.bing.com/th/id/R.f8658db9903bc14329cb1546b1ff2b9d?rik=xO9YXxMB8i%2f1YA&riu=http%3a%2f%2fwww.publicdomainpictures.net%2fpictures%2f180000%2fvelka%2fcat-1464103447LmK.jpg&ehk=37xE8g%2bjcEc4VsO23ii4JtkJLsVYOKc%2few5eq%2fJvhbI%3d&risl=&pid=ImgRaw&r=0" height="300" width="auto" alt="He is waiting for you.">
+          <figcaption>He is <em>WAITING</em> for you.</figcaption>
+          <img src="https://th.bing.com/th/id/R.bc1q9shqng58tykf3kmwukzez6h5xne559f5gfu2l8?rik=C5UgTY7QDLgheA&riu=http%3a%2f%2fwww.publicdomainpictures.net%2fpictures%2f90000%2fvelka%2fcat-14022476612Gk.jpg&ehk=rGq0mYpRYd1SBLZKLOaYKycYgrjsFvIBeyICAd6ZF2k%3d&risl=&pid=ImgRaw&r=0" height="300" width="auto" alt="What a cute baby cat.">
+          <figcaption>What a cute <em>BABY</em> cat.</figcaption>  
+          <img src="https://www.publicdomainpictures.net/pictures/50000/velka/cat-1373445873hvw.jpg" height="300" width="auto" alt="Take me home, or...">
+          <figcaption>Take me home <em>OR....</em></figcaption> 
+        </section>
+        <section>
+           <ul>
+             <h5>Take care about your brand new cat:</h5>
+          <li>healthy food</li>
+          <li>regular visits to veterinarian</li>
+          <li>toys and stimulation for your baby cat</li>
+          <li>regular hygiene</li>
+          <li>love and kindness, <em>A LOT OF</em></li>
+        </ul>
+        </section>
+        <section>
+  <h6>Lets adopt your pet</h6>
+  <p>Put your infos below to next step for adopt your brand new cat🐱</p>
+
+  <form action="/adopt-cat">
+    <label for="name">Full name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="cat-type">cat preferences:</label><br>
+    <select id="cat-type" name="cat-type">
+      <option value="filhote">baby</option>
+      <option value="adulto">adult</option>
+      <option value="idoso">ancient</option>
+    </select><br><br>
+
+    <label for="ambiente">Ambient:</label><br>
+    <input type="radio" id="indoor" name="environment" value="indoor" checked>
+    <label for="indoor">Interior</label>
+    <input type="radio" id="outdoor" name="environment" value="outdoor">
+    <label for="outdoor">Exterior</label><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40" placeholder="Tell us why you want a cat..."></textarea><br><br>
+
+    <button type="submit">submit your adoption order</button>
+  </form>
+        </section>
+    </main>
+    <footer>
+      <p>Learn more about responsible adoption - <a href="https://www.freecodecamp.org">AdoteUmGatinho.pt</a></p>
+      <p>No Copyright - <a href="https://www.freecodecamp.org">freeCodeCamp.org</a></p>
+    </footer>
+  </body>
+</html>
